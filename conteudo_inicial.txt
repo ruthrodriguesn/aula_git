@@ -1,0 +1,5 @@
+Versão 1: Este é o conteúdo inicial do arquivo.
+Versão 2: Adiciona uma segunda linha com informações atualizadas.
+#verificando o status do repositório e se  a sincronização com o remoto está ok.
+outras linhas
+testando novas inclusões
